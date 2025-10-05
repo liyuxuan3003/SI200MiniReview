@@ -1,0 +1,3 @@
+# SI200MiniReview
+
+SI200MiniReview是一个适用于上科大SI200课程（研究生论文写作）小综述的LaTeX文档类，基于article创建。
