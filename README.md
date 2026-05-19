@@ -58,7 +58,7 @@ git submodule add git@github.com:liyuxuan3003/SI200MiniReview.git si200-mini-rev
 |------|------|------|------|
 | 1 | `{n}` | 必选 | 问题编号（1-5），对应五道预设题目 |
 
-五道预设题目：
+五道预设题目
 
 | n | 题干 |
 |---|------|
