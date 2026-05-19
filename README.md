@@ -6,10 +6,10 @@ SI200MiniReview提供了一个适用于上海科技大学SI200课程小综述的
 
 ## 主要特点
 
-- 仿Word模板版式，Times New Roman字体，1.5倍行距。
-- 预设五道固定题目，自动排版问题描述。
-- `\maketitle`重定义，显示"Mini Review over 标题"及作者学号。
-- `\makenotice`自动输出字数声明。
+- 仿SI200提供的Word模板版式，Times New Roman字体，1.5倍行距。
+- `\maketitle`重定义以显示“Mini Review over ...”以及作者和学号。
+- `\makenotice`命令用于输出声明和字数。
+- `Question`环境自动输出五个问题的题干。
 
 ## 引入方式
 
@@ -39,15 +39,14 @@ git submodule add git@github.com:liyuxuan3003/SI200MiniReview.git si200-mini-rev
 
 | 命令 | 说明 |
 |------|------|
-| `\studentid{id}` | 设置学号，在`\maketitle`中显示 |
-| `\maketitle` | 重定义的标题命令，输出"Mini Review over 标题"及作者、学号 |
+| `\studentid{id}` | 设置文档标题中的学号 |
 | `\makenotice{count}` | 输出声明及字数统计 |
 
 ## 自定义环境
 
 ### `Question`
 
-每个问题的写作环境，自动提供5个预设问题模板。
+小综述的问题环境。
 
 ```latex
 \begin{Question}{n}
