@@ -57,3 +57,13 @@ git submodule add git@github.com:liyuxuan3003/SI200MiniReview.git si200-mini-rev
 | 序号 | 格式 | 类型 | 说明 |
 |------|------|------|------|
 | 1 | `{n}` | 必选 | 问题编号（1-5），对应五道预设题目 |
+
+五道预设题目：
+
+| n | 题干 |
+|---|------|
+| 1 | What is the research problem, and what is the significance of the research? |
+| 2 | What is state-of-the-art research status of the research problem? |
+| 3 | Describe the methodology of the paper, and describe the advantage of the proposed method over state-of-the-art. |
+| 4 | What is the conclusion? On what way can one can possibly improve the performance of the method. |
+| 5 | What is the inspiration of the paper to your own research, like on writing, on theory development, on experimental design, or on research idea etc.? |
