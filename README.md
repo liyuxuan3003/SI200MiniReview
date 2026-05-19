@@ -8,7 +8,7 @@
 
 ## 引入方式
 
-SI200MiniReview以Git子模块形式引入项目：
+SI200MiniReview以Git子模块的形式引入项目
 
 ```bash
 git submodule add git@github.com:liyuxuan3003/SI200MiniReview.git si200-mini-review
