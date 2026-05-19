@@ -1,10 +1,17 @@
 # SI200MiniReview
 
-适用于上海科技大学SI200课程（研究生论文写作）小综述的文档类，基于`article`，仿Word模板的版式。
+SI200MiniReview提供了一个适用于上海科技大学SI200课程小综述的文档类`si200-mini-review`，以Git子模块方式引入，基于`article`。
 
 若需要完整的模板工程，参见SI200MiniReviewTemplate：https://github.com/liyuxuan3003/SI200MiniReviewTemplate
 
 推荐搭配Minimus使用：https://github.com/liyuxuan3003/Minimus
+
+## 主要特点
+
+- 仿Word模板版式，Times New Roman字体，1.5倍行距。
+- 预设五道固定题目，自动排版问题描述。
+- `\maketitle`重定义，显示"Mini Review over 标题"及作者学号。
+- `\makenotice`自动输出字数声明。
 
 ## 引入方式
 
@@ -14,13 +21,13 @@ SI200MiniReview以Git子模块的形式引入项目
 git submodule add git@github.com:liyuxuan3003/SI200MiniReview.git si200-mini-review
 ```
 
-在主文件顶层指定输入路径：
+在主文件顶层指定输入路径
 
 ```latex
 \makeatletter\def\input@path{{si200-mini-review}}\makeatother
 ```
 
-使用文档类：
+使用文档类
 
 ```latex
 \documentclass{si200-mini-review}
