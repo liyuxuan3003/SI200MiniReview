@@ -2,9 +2,10 @@
 
 SI200MiniReview提供了一个适用于上海科技大学SI200课程小综述的文档类`si200-mini-review`，以Git子模块方式引入，基于`article`。
 
+SI200MiniReview是LumosLaTeX计划的一部分：https://github.com/liyuxuan3003/LumosLaTeX
+
 若需要完整的模板工程，参见SI200MiniReviewTemplate：https://github.com/liyuxuan3003/SI200MiniReviewTemplate
 
-SI200MiniReview是LumosLaTeX计划的一部分：https://github.com/liyuxuan3003/LumosLaTeX
 ## 主要特点
 
 - 仿SI200提供的Word模板版式，Times New Roman字体，1.5倍行距。
