@@ -2,9 +2,9 @@
 
 适用于上海科技大学SI200课程（研究生论文写作）小综述的文档类，基于`article`，仿Word模板的版式。
 
-若需要完整的模板工程，参见SI200MiniReviewTemplate：https://github.com/liyuxuan3003/SI200MiniReviewTemplate。
+若需要完整的模板工程，参见SI200MiniReviewTemplate：https://github.com/liyuxuan3003/SI200MiniReviewTemplate
 
-推荐搭配Minimus使用：https://github.com/liyuxuan3003/Minimus。
+推荐搭配Minimus使用：https://github.com/liyuxuan3003/Minimus
 
 ## 引入方式
 
